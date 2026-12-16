@@ -2,7 +2,7 @@
 // Source: https://drive.google.com/drive/folders/1QEzJxAd9b2C4aFcHxrP03M42PPDZhPT-?usp=sharing
 // Run "npm run sync:drive" after changing the Google Drive folder.
 
-export const drivePortfolioSyncedAt = "2026-12-15T19:14:02.376Z"
+export const drivePortfolioSyncedAt = "2026-12-16T11:33:28.547Z"
 
 export const drivePortfolioCategories = [
   {
